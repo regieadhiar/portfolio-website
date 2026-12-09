@@ -3,7 +3,7 @@
  * Override the origin with NEXT_PUBLIC_SITE_URL on deploy.
  */
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://egyadya.my.id";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://regieadhiar.vercel.app";
 
 export const SITE_NAME = "Regie Adhia R";
 

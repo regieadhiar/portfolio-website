@@ -67,6 +67,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+        <meta name="google-site-verification" content="I7m25Cb53ibVoFHI5c2Kz-lZpPeqgg1QjoHrG9krO60" />
       </head>
       <body
         suppressHydrationWarning
